@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>GemGuide</title>
+<meta name="description" content="Learn ten gemstones: the nine Navaratna stones and opal. Prices, uses, hardness, how to check a certificate and how to spot fakes.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M9 4h14l7 9-14 16L2 13z' fill='%23d3123f'/%3E%3Cpath d='M9 4h14l-7 9z' fill='%23ff8fa3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&family=Rozha+One&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hero">
+  <nav>
+    <strong>GemGuide</strong>
+    <a href="#stones">Stones</a><a href="#prices">Prices</a><a href="#uses">Uses</a><a href="#genuine">Avoid fakes</a><a href="#hardness">Hardness</a><a href="#compare">Compare</a><a href="#quiz">Quiz</a>
+  </nav>
+  <div class="hero-grid">
+    <div>
+      <h1>Know your gemstones</h1>
+      <p>The nine Navaratna stones, plus opal. What they're made of, what they cost, where they're used and how not to get fooled by a fake.</p>
+      <p><a class="btn" href="#stones">Browse the stones</a></p>
+      <p class="note">Or tap any stone in the pendant.</p>
+    </div>
+    <div id="pendant"></div>
+  </div>
+</header>
+
+<main>
+<section id="stones">
+  <h2>The ten stones</h2>
+  <div class="controls">
+    <label>Search<input id="search" type="search" placeholder="Try Neelam or beryl"></label>
+    <label>Colour<select id="colour"><option value="">Any colour</option></select></label>
+    <label>Hardness<select id="hard">
+      <option value="">Any hardness</option><option value="high">8 and above</option>
+      <option value="mid">7 to 7.9</option><option value="low">Below 7</option></select></label>
+    <label>Sort by<select id="sort">
+      <option value="">Traditional order</option><option value="cheap">Lowest starting price</option>
+      <option value="costly">Highest top price</option><option value="tough">Hardest first</option></select></label>
+  </div>
+  <p id="count" aria-live="polite"></p>
+  <div id="cards"></div>
+</section>
+
+<section id="prices" class="night">
+  <h2>From a few hundred rupees to several lakh</h2>
+  <p>Rough price per carat for natural or cultured stones in India. Each step to the right is ten times more expensive. The diamond range is for a 1-carat stone, and the pearl range is for cultured pearls.</p>
+  <div id="pricebars"></div>
+  <p class="small">I put these together in December 2026 from guides by <a href="https://www.gempundit.com/gemstones/precious">GemPundit</a>, <a href="https://www.gempundit.com/blog/real-diamond-price-in-india-2026">GemPundit diamonds</a>, <a href="https://blog.bluestone.com/yellow-sapphire-gemstone-price-guide-complete-buyers-handbook/">BlueStone</a>, <a href="https://www.shubhgems.com/red-coral-price-in-india">Shubh Gems</a>, <a href="https://www.newsx.com/brand-desk/top-10-valuable-gemstones-in-astrology-their-price-172667/">NewsX</a>, <a href="https://rudragram.com/pages/gemstone-price-list">RudraGram</a>, <a href="https://myratna.com/collections/pearl">MyRatna</a> and <a href="https://www.gemsroot.com/collections/opal-uppal">Gemsroot</a>. Sellers disagree a lot, and rare stones cost far more.</p>
+</section>
+
+<section id="uses">
+  <h2>Where each stone is used</h2>
+  <div id="uselist"></div>
+</section>
+
+<section id="genuine" class="deep">
+  <h2>Check the certificate yourself</h2>
+  <p>Do this before you pay, and do it on the lab's own website. Don't rely on the seller's screenshot or a link they send you.</p>
+  <div class="check">
+    <ol>
+      <li><b>Find the report number.</b> It's printed on the certificate, and sometimes laser-marked on the edge of a diamond.</li>
+      <li><b>Type the lab's website yourself.</b> A QR code on a fake card can open a fake page.</li>
+      <li><b>Look up the number.</b> If nothing comes up, or it's a different stone, stop there.</li>
+      <li><b>Match the stone, not just the number.</b> Compare weight, measurements, shape and colour. GIA has found stones with fake inscriptions that didn't match their reports.</li>
+      <li><b>Read the comments and treatment lines.</b> This is where heating, filling, oiling or lab-grown origin shows up.</li>
+    </ol>
+    <figure>
+      <div class="report">
+        <strong>Gemstone report</strong><em>Sample for learning. Not a real report.</em>
+        <dl><dt>Report no.</dt><dd>000000 <mark>Look this up</mark></dd><dt>Weight</dt><dd>2.05 carat <mark>Weigh the stone</mark></dd><dt>Measurements</dt><dd>7.9 × 6.6 × 4.4 mm <mark>Best match test</mark></dd><dt>Species</dt><dd>Natural corundum <mark>Must say natural</mark></dd><dt>Variety</dt><dd>Ruby</dd><dt>Treatment</dt><dd>Indications of heating <mark>Changes the price</mark></dd></dl>
+      </div>
+    </figure>
+  </div>
+  <h3>Where to verify</h3>
+  <div class="labs">
+    <p><b>GIA</b><br>Diamonds, coloured stones and pearls. Free lookup.<br><a href="https://www.gia.edu/report-check-landing">Open GIA Report Check</a></p>
+    <p><b>IGI (International Gemological Institute)</b><br>Common on diamond jewellery in India. Use the Verify Report button.<br><a href="https://www.igi.org/">Open igi.org</a></p>
+    <p><b>IIGJ-RLC, Jaipur and Delhi</b><br>GJEPC's labs, useful for testing coloured stones. Ask the lab to confirm a report.<br><a href="https://gjepc.org/solitaire/?p=14299">Read about the labs</a></p>
+    <p><b>BIS Care app</b><br>Checks the six-character HUID on hallmarked gold. It checks the gold, not the gemstone.<br><a href="https://www.bis.gov.in/hallmarking-overview/consumer-protection/">Open the BIS page</a></p>
+  </div>
+</section>
+
+<section id="fakes">
+  <h2>How each stone is faked</h2>
+  <p>These signs should make you suspicious. They can't prove a stone is real, because a good lab-made stone can pass every home test.</p>
+  <div id="fakelist"></div>
+  <div class="advice">
+    <div><h3>Walk away if</h3><ul>
+      <li>The price is far below every other seller.</li>
+      <li>The seller won't allow independent testing.</li>
+      <li>The certificate is from the shop itself, or a lab you can't trace.</li>
+      <li>The lab's name copies a famous one. Read the full name, not just the initials.</li>
+      <li>You're being rushed, or promised guaranteed luck or cures.</li></ul></div>
+    <div><h3>Ask for in writing</h3><ul>
+      <li>Natural, lab-grown or imitation.</li>
+      <li>Every treatment, such as heat, oil, glass or dye.</li>
+      <li>Exact weight in carats, not only ratti.</li>
+      <li>A return period that depends on an independent lab test.</li>
+      <li>A proper GST bill with the stone described on it.</li></ul></div>
+    <div><h3>Don't try at home</h3><ul>
+      <li>Scratch tests, which can damage real stones too.</li>
+      <li>Flame or hot-needle tests, which can ruin opal, pearl, coral and emerald.</li>
+      <li>Acid or vinegar, which eats into pearl and coral.</li>
+      <li>Fog or water-drop tests as proof. They're unreliable.</li></ul></div>
+  </div>
+</section>
+
+<section id="hardness" class="tint">
+  <h2>Pearl scratches easily, diamond hardly at all</h2>
+  <p>The Mohs scale ranks scratch resistance from 1 to 10. It's an order, not a measurement, so 10 is far more than twice as hard as 5. Where a stone has a range, the bar shows the lower value.</p>
+  <div id="bars"></div>
+</section>
+
+<section id="compare">
+  <h2>Compare two stones</h2>
+  <div class="controls">
+    <label>First stone<select id="first"></select></label>
+    <label>Second stone<select id="second"></select></label>
+  </div>
+  <div id="table"></div>
+</section>
+
+<section id="quiz" class="deep">
+  <h2>Guess the gemstone</h2>
+  <div id="quizbox" aria-live="polite"></div>
+</section>
+</main>
+
+<footer>
+  <p>This is a learning project. Property values are typical textbook ranges, and prices are rough guides, not quotes. Planet links are part of Indian tradition, not science. Only a gem lab can say for sure what a real stone is.</p>
+  <p>Made by Vishesh Gyanchandani, with help from Claude. <a href="https://github.com/vishesh-techy/gem-guide">See the code on GitHub</a></p>
+</footer>
+
+<dialog id="detail" aria-labelledby="dname" tabindex="-1"><div id="dbody"></div></dialog>
+<script src="js/gems.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
