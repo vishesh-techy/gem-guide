@@ -1,6 +1,6 @@
 # GemGuide
 
-A small website about ten gemstones: the nine Navaratna stones (ruby, pearl, red coral, emerald, yellow sapphire, diamond, blue sapphire, hessonite and cat's eye), plus opal.
+A small site about ten gemstones: the nine Navaratna stones (ruby, pearl, red coral, emerald, yellow sapphire, diamond, blue sapphire, hessonite and cat's eye), plus opal.
 
 It tells you what each one is made of, roughly what it costs in India, where it's used, and how people fake it.
 
@@ -10,7 +10,7 @@ It tells you what each one is made of, roughly what it costs in India, where it'
 > - **Properties** like hardness and refractive index are typical textbook ranges.
 > - **Prices** are rough ranges from Indian sellers' guides, collected in December 2026. They aren't live prices or quotes.
 > - **Signs of a fake** can make you suspicious, but only a gem lab can confirm a stone.
-> - **AI-assisted:** the code and text were written with Claude.
+> - **AI-assisted:** the code and text were written with AI assistance.
 
 ## What you can do
 
@@ -33,7 +33,7 @@ It tells you what each one is made of, roughly what it costs in India, where it'
 git clone https://github.com/vishesh-techy/gem-guide.git
 ```
 
-Then double-click `index.html`. It's plain HTML, CSS and JavaScript, no build step. Only the fonts come from the internet (Google Fonts).
+Then double-click `index.html`. Its plain HTML, CSS and JavaScript, so no build step. Only the fonts come from the internet (Google Fonts).
 
 ## How it fits together
 
@@ -44,9 +44,9 @@ Then double-click `index.html`. It's plain HTML, CSS and JavaScript, no build st
 | `css/style.css` | Colours and layout, with a dark mode |
 | `tests/run-tests.js` | Checks the facts for gaps and mistakes |
 
-The gems are drawn by code as SVG, so there are no photos to load. The price chart uses a log scale, because prices go from a few hundred rupees to several lakh per carat.
+The gems are drawn by code as SVG, so there's no photos to load. The price chart uses a log scale, because prices go from a few hundred rupees to several lakh per carat.
 
-**Want to add a stone?** Copy one block in `js/gems.js` and change the facts. The cards, charts and comparison pick it up. The first test expects ten stones, so change that number too.
+**Want to add a stone?** Copy one block in `js/gems.js` and change the facts. The cards, charts and comparison will pick it up on their own. The first test expects ten stones though, so change that number too.
 
 ## Tests
 
